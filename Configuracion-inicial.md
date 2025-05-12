@@ -30,7 +30,10 @@ Navega hasta la carpeta BookStore descomprimida y ábrela.
 
 Y listo ya puedes empezar a trabajar sobre el proyecto de bookstore
 
-### Instalación de Dependencias
+### 2) Instalación de Dependencias
+
+En Visual Studio Code
+
 1. Instala las dependencias de Python:
    ```bash
    pip install -r requirements.txt
