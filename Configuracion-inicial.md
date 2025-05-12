@@ -12,13 +12,22 @@ Asegúrate de tener instaladas las siguientes herramientas:
 - **Git**: Para clonar el repositorio.
 - **AWS CLI** (opcional): Si usas Amazon RDS o EKS, configura las credenciales de AWS.
 
-### 1) Clonar el Repositorio
-1. Obtén el código fuente desde Interactiva Virtual o un repositorio GitHub:
-   ```bash
-   git clone <URL-del-repositorio>
-   cd BookStore
+### 1) Abrir el Repositorio de bookstore en visual estudio code
+1. Descargar el archivo .zip
+2. Descomprimir el archivo
+Extrae el contenido del archivo .zip en tu sistema:
+En Windows/Mac: Haz clic derecho sobre el archivo y selecciona "Extraer todo" o usa una herramienta como WinRAR/7-Zip.
+En Linux: Usa el comando:
+ ```bash
+   unzip BookStore.zip -d ~/Proyectos/BookStore
    ```
-2. Verifica que la estructura del proyecto (carpetas como `controllers`, `models`, `templates`) esté completa.
+
+Verifica que se haya creado una carpeta BookStore con la estructura del proyecto (carpetas como controllers, models, templates).
+3. Abrir en Visual Studio Code
+Selecciona Archivo > Abrir Carpeta (o File > Open Folder).
+Navega hasta la carpeta BookStore descomprimida y ábrela.
+
+Y listo ya puedes empezar a trabajar sobre el proyecto de bookstore
 
 ### Instalación de Dependencias
 1. Instala las dependencias de Python:
