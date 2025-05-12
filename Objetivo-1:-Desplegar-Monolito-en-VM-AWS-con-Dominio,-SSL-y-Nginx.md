@@ -1,61 +1,65 @@
-## **Objetivo 1: Desplegar Monolito en VM AWS con Dominio, SSL y Nginx**
+## Documentación del Proyecto BookStore - Separada por Objetivos
 
-### **Configuración AWS Básica:**
+---
+
+## Objetivo 1: Desplegar Monolito en VM AWS con Dominio, SSL y Nginx
+
+### Configuración AWS Básica:
 
 * **EC2 Instance:**
 
-  * Lanzar una instancia EC2 
-  * Configurar Security Group permitiendo:
+  * Creamos una instancia EC2.
+  * Configuramos el Security Group permitiendo:
 
-    * SSH (puerto 22, desde tu IP).
+    * SSH (puerto 22, desde nuestra IP).
     * HTTP (puerto 80, desde cualquier IP).
     * HTTPS (puerto 443, desde cualquier IP).
-  * Asignar una Elastic IP fija para vincular al dominio.
+  * Asignamos una Elastic IP fija para vincularla al dominio.
 
 * **Configuración del Dominio:**
 
-  * Adquirir un dominio.
-  * Crear una Hosted Zone en AWS Route 53.
-  * Apuntar los servidores NS del registrador de dominio hacia Route 53.
-  * Crear un registro `A` apuntando al Elastic IP asignado.
+  * Adquirimos un dominio.
+  * Creamos una Hosted Zone en AWS Route 53.
+  * Apuntamos los servidores NS del registrador de dominio hacia Route 53.
+  * Creamos un registro `A` apuntando a la Elastic IP asignada.
 
 ---
 
-### **Instalación del Software en EC2:**
+### Instalación del Software en EC2:
 
 * **Docker:**
 
-  * Instalación Docker en EC2 (Amazon Linux 2 o Ubuntu).
-  * Configuración inicial del servicio Docker (habilitar inicio automático).
+  * Instalamos Docker en la instancia EC2 (Amazon Linux 2 o Ubuntu).
+  * Configuramos el servicio Docker para que inicie automáticamente.
 
 * **Docker Compose:**
 
-  * Instalación de Docker Compose versión estable.
-  * Validación instalación con comando `docker-compose --version`.
+  * Instalamos Docker Compose versión estable.
+  * Validamos la instalación con el comando `docker-compose --version`.
 
 * **Nginx:**
 
-  * Instalación y configuración inicial de Nginx.
-  * Habilitación y prueba del servicio.
+  * Instalamos y configuramos inicialmente Nginx.
+  * Habilitamos y probamos el servicio.
 
 ---
 
-### **Despliegue del Monolito en EC2:**
+### Despliegue del Monolito en EC2:
 
-* Clonado del repositorio Git del proyecto:
+* Clonamos el repositorio Git del proyecto:
 
   ```bash
-  git clone <URL_de_tu_repo>
+  git clone <URL_de_nuestro_repo>
   cd bookstore-proyecto2
   ```
 
-* Ejecución de la aplicación usando Docker Compose:
+* Ejecutamos la aplicación usando Docker Compose:
 
   ```bash
   docker-compose up -d
   ```
 
-* Validación que la aplicación está funcionando localmente (dentro de EC2):
+* Validamos que la aplicación esté funcionando localmente (dentro de EC2):
 
   ```bash
   curl http://localhost:5000
@@ -63,9 +67,9 @@
 
 ---
 
-### **Configuración del Proxy Inverso con Nginx:**
+### Configuración del Proxy Inverso con Nginx:
 
-* Crear archivo configuración Nginx (`/etc/nginx/conf.d/bookstore.conf`):
+* Creamos un archivo de configuración para Nginx (`/etc/nginx/conf.d/bookstore.conf`):
 
   ```nginx
   server {
@@ -82,7 +86,7 @@
   }
   ```
 
-* Verificar configuración y reiniciar Nginx:
+* Verificamos la configuración y reiniciamos Nginx:
 
   ```bash
   sudo nginx -t
@@ -91,9 +95,9 @@
 
 ---
 
-### **Configuración SSL con Let’s Encrypt (Certbot):**
+### Configuración SSL con Let’s Encrypt (Certbot):
 
-* Instalación de Certbot (según SO de tu EC2):
+* Instalamos Certbot (según el sistema operativo de nuestra EC2):
 
   ```bash
   # Amazon Linux 2
@@ -105,15 +109,15 @@
   sudo apt install certbot python3-certbot-nginx -y
   ```
 
-* Generar certificado SSL y actualizar automáticamente Nginx:
+* Generamos el certificado SSL y actualizamos automáticamente Nginx:
 
   ```bash
   sudo certbot --nginx -d proyecto2.midominio.tld
   ```
 
-* Validar acceso seguro a través del navegador (`https://proyecto2.midominio.tld`).
+* Validamos el acceso seguro a través del navegador (`https://proyecto2.midominio.tld`).
 
-* Configurar renovación automática del certificado:
+* Configuramos la renovación automática del certificado:
 
   ```bash
   sudo certbot renew --dry-run
@@ -121,10 +125,11 @@
 
 ---
 
-### **Pruebas y Validaciones Finales del Objetivo 1:**
+### Pruebas y Validaciones Finales del Objetivo 1:
 
-* Verificación completa de la aplicación accediendo al dominio configurado con HTTPS.
-* Prueba de funcionalidades básicas de la aplicación desplegada (registro, login, ver catálogo, comprar, etc.).
+* Verificamos completamente la aplicación accediendo al dominio configurado con HTTPS.
+* Probamos las funcionalidades básicas de la aplicación desplegada (registro, login, ver catálogo, comprar, etc.).
 
 ---
 
+Cada objetivo se detallará ampliamente en el archivo `readme.md` final, con pasos específicos, comandos utilizados, configuraciones relevantes, diagramas de arquitectura, decisiones tomadas, desafíos y soluciones, asegurando claridad y seguimiento de cada fase del proyecto.
