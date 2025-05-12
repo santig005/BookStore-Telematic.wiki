@@ -6,6 +6,11 @@ Este objetivo representó un cambio significativo en la forma en que estructuram
 * Refactorizamos el código original y lo organizamos en tres microservicios separados, cada uno con su propio entorno de ejecución y dependencias.
 * Establecimos convenciones para las rutas y para la comunicación entre servicios utilizando APIs REST.
 
+### Diagrama de despliegue:
+
+EL diagrama de despliegue que hicimos para estos microservicios en Kubernetes (EKS):
+![image](https://github.com/user-attachments/assets/e8ba03c1-a5a6-4e9d-8657-3cbd196e530f)
+
 ### Containerización:
 
 * Creamos Dockerfiles personalizados para cada microservicio, asegurando que cada imagen fuera lo más liviana y eficiente posible.
