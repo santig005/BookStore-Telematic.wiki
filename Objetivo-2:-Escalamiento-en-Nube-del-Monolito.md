@@ -28,5 +28,3 @@
 
 * Validamos el acceso a la aplicación escalada utilizando nuestro dominio(https://www.grwmdtmfsvjyy.store/) y SSL.
 * Realizamos pruebas de carga y verificamos el correcto funcionamiento del escalado y la alta disponibilidad.
-
----
