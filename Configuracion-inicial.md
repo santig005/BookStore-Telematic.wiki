@@ -55,7 +55,7 @@ En Visual Studio Code
      docker-compose --version
      ```
 
-3) Configuración de la Base de Datos
+## 3) Configuración de la Base de Datos
 Amazon RDS
 
 Crea una instancia de MySQL en AWS RDS desde la consola de AWS Academy.
@@ -65,7 +65,7 @@ Actualiza el archivo config.py con la conexión a RDS:
 SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://<usuario>:<contraseña>@<endpoint>/<nombre_db>'
 ```
 
-4) Ejecución Local 
+## 4) Ejecución Local 
 Ajusta el archivo docker-compose.yml para usar RDS
 Como usamos RDS, no necesitamos un contenedor local para la base de datos. Modifica docker-compose.yml así:
 yaml
