@@ -1,5 +1,3 @@
-¡Excelente proyecto! Es un recorrido muy completo por arquitecturas monolíticas, escalables y de microservicios en AWS. Aquí te presento un paso a paso detallado para abordar cada objetivo.
-
 **Consideraciones Generales Previas (Para todo el proyecto):**
 
 1.  **Control de Versiones (Git):**
