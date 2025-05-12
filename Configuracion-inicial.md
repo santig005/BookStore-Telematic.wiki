@@ -56,28 +56,12 @@ En Visual Studio Code
      ```
 
 ### Configuración de la Base de Datos
-1. **Opción 1: Usar Amazon RDS (Recomendado)**
+**Amazon RDS**
    - Crea una instancia de MySQL en AWS RDS desde la consola de AWS Academy.
    - Obtén el endpoint (por ejemplo, `bookstore-db.xxx.us-east-1.rds.amazonaws.com`) y las credenciales (usuario, contraseña, nombre de la base de datos).
    - Actualiza el archivo `config.py` con la conexión:
      ```python
      SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://<usuario>:<contraseña>@<endpoint>/<nombre_db>'
-     ```
-2. **Opción 2: Usar MySQL Local**
-   - Instala MySQL:
-     ```bash
-     sudo apt install mysql-server -y
-     ```
-   - Crea una base de datos y usuario:
-     ```sql
-     CREATE DATABASE bookstore;
-     CREATE USER 'bookstore_user'@'localhost' IDENTIFIED BY 'tu_contraseña';
-     GRANT ALL PRIVILEGES ON bookstore.* TO 'bookstore_user'@'localhost';
-     FLUSH PRIVILEGES;
-     ```
-   - Actualiza `config.py` con:
-     ```python
-     SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://bookstore_user:tu_contraseña@localhost/bookstore'
      ```
 
 ### Ejecución Local (Opcional)
