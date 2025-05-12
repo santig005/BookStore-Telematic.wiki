@@ -1,7 +1,3 @@
-El contenido detallado que iría específicamente en el **Objetivo 1** según lo que compartiste anteriormente sería el siguiente:
-
----
-
 ## **Objetivo 1: Desplegar Monolito en VM AWS con Dominio, SSL y Nginx**
 
 ### **Configuración AWS Básica:**
