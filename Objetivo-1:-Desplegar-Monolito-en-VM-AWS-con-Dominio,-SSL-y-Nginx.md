@@ -12,10 +12,8 @@
 
 * **Configuración del Dominio:**
 
-  * Adquirimos un dominio.
-  * Creamos una Hosted Zone en AWS Route 53.
-  * Apuntamos los servidores NS del registrador de dominio hacia Route 53.
-  * Creamos un registro `A` apuntando a la Elastic IP asignada.
+  * Adquirimos un dominio el cual apunta hacia la ip 54.198.36.108
+  * Dominio final: https://www.grwmdtmfsvjyy.store/
 
 ---
 
