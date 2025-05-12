@@ -1,6 +1,5 @@
 ### Ejemplo de Configuración Inicial para tu README.md
 
-```
 ## Configuración Inicial
 
 Esta sección describe los pasos para preparar el entorno de desarrollo y producción antes de desplegar la aplicación BookStore.
