@@ -116,7 +116,3 @@
 
 * Verificamos completamente la aplicación accediendo al dominio configurado con HTTPS
 * Probamos las funcionalidades básicas de la aplicación desplegada (registro, login, ver catálogo, comprar, etc.)
-
----
-
-Cada objetivo se detallará ampliamente en el archivo `readme.md` final, con pasos específicos, comandos utilizados, configuraciones relevantes, diagramas de arquitectura, decisiones tomadas, desafíos y soluciones, asegurando claridad y seguimiento de cada fase del proyecto.
