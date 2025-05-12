@@ -61,12 +61,12 @@
 
 ### Configuración del Proxy Inverso con Nginx:
 
-* Creamos un archivo de configuración para Nginx (`/etc/nginx/conf.d/bookstore.conf`):
+* Creamos un archivo de configuración para Nginx (`/etc/nginx/sites-available/bookstore`):
 
   ```nginx
   server {
       listen 80;
-      server_name proyecto2.midominio.tld;
+      server_name https://www.grwmdtmfsvjyy.store/
 
       location / {
           proxy_pass http://127.0.0.1:5000;
