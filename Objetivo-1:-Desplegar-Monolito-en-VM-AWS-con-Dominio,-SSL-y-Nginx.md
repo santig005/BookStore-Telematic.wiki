@@ -1,3 +1,13 @@
+El primer objetivo del proyecto consistió en tomar la aplicación BookStore monolítica existente y desplegarla en un entorno de nube básico pero funcional en AWS, utilizando una única Máquina Virtual (VM). Los requisitos incluían también la configuración de un dominio propio, seguridad mediante SSL y el uso de Nginx como proxy inverso.
+
+Para visualizar el sistema y su interacción principal en esta etapa, se presenta a continuación el Diagrama de Contexto del Sistema:
+
+![image](https://github.com/user-attachments/assets/4d9085b1-9d84-46fa-902c-3590f98dc44b)
+
+Como se ve en el diagrama, el sistema `BookStore Monolithic Application` es utilizado directamente por el `Usuario de BookStore` a través de HTTPS para realizar todas las operaciones de la plataforma.
+
+A continuación, se detallan los pasos realizados para la configuración y despliegue:
+
 ### Configuración AWS Básica:
 
 * **EC2 Instance:**
