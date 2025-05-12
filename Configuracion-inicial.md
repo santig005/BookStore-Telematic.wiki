@@ -90,19 +90,3 @@ En Visual Studio Code
    docker-compose up -d
    ```
 3. Accede a la aplicación en `http://localhost:5000` para verificar que funcione.
-
-### Notas
-- Si usas RDS, asegúrate de que el Security Group de la instancia EC2 permita conexiones al puerto 3306.
-- Guarda las credenciales de la base de datos en un lugar seguro y no las compartas en el repositorio público.
-
-```
-
----
-
-### Notas:
-- **Flexibilidad**: Incluí ambas opciones (RDS y MySQL local) para que el lector pueda elegir según su entorno. El PDF sugiere usar servicios administrados como RDS, así que se destaca como recomendado.
-- **Pasos Prácticos**: Los comandos y ejemplos son específicos y replicables, con instrucciones para Ubuntu (compatible con EC2).
-- **Formato**: Uso encabezados (`##`, `###`) y bloques de código para facilitar la lectura.
-- **Opcionalidad**: La ejecución local es opcional, pero útil para pruebas antes del despliegue en AWS.
-
-¿Te parece bien esta sección? Si quieres ajustar algo (por ejemplo, omitir la ejecución local o añadir más detalles), ¡dímelo! ¿Seguimos con **Despliegue Monolítico en AWS**?
