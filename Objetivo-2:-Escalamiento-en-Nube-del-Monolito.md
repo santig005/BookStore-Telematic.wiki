@@ -1,5 +1,3 @@
-## Objetivo 2: Escalamiento del Monolito en Nube AWS
-
 En esta etapa, buscamos transformar nuestra arquitectura inicial en una solución más robusta y tolerante a fallos. Para ello, implementamos mecanismos de escalamiento horizontal, aprovechando servicios clave de AWS como RDS, ALB y Auto Scaling Groups. Este objetivo nos permitió garantizar alta disponibilidad, así como preparar la infraestructura para responder automáticamente ante incrementos en la demanda.
 
 ### Configuración AWS para Escalamiento:
@@ -24,6 +22,10 @@ En esta etapa, buscamos transformar nuestra arquitectura inicial en una solució
 * Implementamos un ALB que se encargó de distribuir el tráfico entre las distintas instancias activas.
 * Vinculamos un certificado SSL mediante AWS Certificate Manager para garantizar la seguridad de las conexiones.
 * Apuntamos nuestro dominio al DNS del ALB para que los usuarios siempre llegaran a una instancia saludable.
+
+## Diagrama de despliegue:
+
+![image](https://github.com/user-attachments/assets/c0526325-aa88-4331-a7ae-27ea5a09e3b4)
 
 ### Pruebas y Validaciones del Escalamiento:
 
