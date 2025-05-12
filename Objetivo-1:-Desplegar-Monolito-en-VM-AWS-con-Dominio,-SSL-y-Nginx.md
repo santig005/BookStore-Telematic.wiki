@@ -8,7 +8,7 @@ El contenido detallado que iría específicamente en el **Objetivo 1** según lo
 
 * **EC2 Instance:**
 
-  * Lanzar una instancia EC2 (tipo recomendado: `t2.micro` o `t3.micro` con Amazon Linux 2 o Ubuntu).
+  * Lanzar una instancia EC2 
   * Configurar Security Group permitiendo:
 
     * SSH (puerto 22, desde tu IP).
@@ -16,9 +16,9 @@ El contenido detallado que iría específicamente en el **Objetivo 1** según lo
     * HTTPS (puerto 443, desde cualquier IP).
   * Asignar una Elastic IP fija para vincular al dominio.
 
-* **Configuración del Dominio (Route 53):**
+* **Configuración del Dominio:**
 
-  * Adquirir un dominio (Freenom o proveedor pago).
+  * Adquirir un dominio.
   * Crear una Hosted Zone en AWS Route 53.
   * Apuntar los servidores NS del registrador de dominio hacia Route 53.
   * Crear un registro `A` apuntando al Elastic IP asignado.
