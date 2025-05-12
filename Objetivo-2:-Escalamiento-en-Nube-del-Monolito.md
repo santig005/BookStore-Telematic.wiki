@@ -26,7 +26,7 @@ En esta etapa, buscamos transformar nuestra arquitectura inicial en una solució
 ## Diagrama de despliegue:
 
 A continuación, presentaremos el diagrama técnico de despliegue:
-![image](https://github.com/user-attachments/assets/c0526325-aa88-4331-a7ae-27ea5a09e3b4)
+![image](https://github.com/user-attachments/assets/b65d3d70-2039-4f8e-b5ae-ef98df68176b)
 
 ### Pruebas y Validaciones del Escalamiento:
 
