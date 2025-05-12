@@ -38,7 +38,7 @@ En Visual Studio Code
    ```bash
    pip install -r requirements.txt
    ```
-2. Instala Docker y Docker Compose (si no están instalados):
+2. Instala Docker y Docker Compose:
    - En Ubuntu:
      ```bash
      sudo apt update
