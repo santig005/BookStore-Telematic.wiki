@@ -23,6 +23,7 @@ En Linux: Usa el comando:
    ```
 
 Verifica que se haya creado una carpeta BookStore con la estructura del proyecto (carpetas como controllers, models, templates).
+
 3. Abrir en Visual Studio Code
 Selecciona Archivo > Abrir Carpeta (o File > Open Folder).
 Navega hasta la carpeta BookStore descomprimida y ábrela.
