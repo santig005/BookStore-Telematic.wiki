@@ -17,6 +17,9 @@
 
 ---
 
+A continuación, presentaremos el diagrama técnico de despliegue:
+![image](https://github.com/user-attachments/assets/3a26474c-2e38-4b3f-b281-2f39dd25b3b5)
+
 ### Instalación del Software en EC2:
 
 * **Docker:**
