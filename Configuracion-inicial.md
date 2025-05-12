@@ -55,38 +55,44 @@ En Visual Studio Code
      docker-compose --version
      ```
 
-### Configuración de la Base de Datos
-**Amazon RDS**
-   - Crea una instancia de MySQL en AWS RDS desde la consola de AWS Academy.
-   - Obtén el endpoint (por ejemplo, `bookstore-db.xxx.us-east-1.rds.amazonaws.com`) y las credenciales (usuario, contraseña, nombre de la base de datos).
-   - Actualiza el archivo `config.py` con la conexión:
-     ```python
-     SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://<usuario>:<contraseña>@<endpoint>/<nombre_db>'
-     ```
+3) Configuración de la Base de Datos
+Amazon RDS
 
-### Ejecución Local (Opcional)
-1. Verifica el archivo `docker-compose.yml` (ajusta si usas RDS):
-   ```yaml
-   version: '3'
-   services:
-     app:
-       build: .
-       ports:
-         - "5000:5000"
-       depends_on:
-         - db
-     db:
-       image: mysql:8.0
-       environment:
-         MYSQL_ROOT_PASSWORD: tu_contraseña
-         MYSQL_DATABASE: bookstore
-       volumes:
-         - db_data:/var/lib/mysql
-   volumes:
-     db_data:
-   ```
-2. Inicia los contenedores:
-   ```bash
-   docker-compose up -d
-   ```
-3. Accede a la aplicación en `http://localhost:5000` para verificar que funcione.
+Crea una instancia de MySQL en AWS RDS desde la consola de AWS Academy.
+Obtén las credenciales (usuario, contraseña, endpoint y nombre de la base de datos). Ejemplo de endpoint: bookstore-db.xxx.us-east-1.rds.amazonaws.com.
+Actualiza el archivo config.py con la conexión a RDS:
+```bash
+SQLALCHEMY_DATABASE_URI = 'mysql+pymysql://<usuario>:<contraseña>@<endpoint>/<nombre_db>'
+```
+
+4) Ejecución Local 
+Ajusta el archivo docker-compose.yml para usar RDS
+Como usamos RDS, no necesitamos un contenedor local para la base de datos. Modifica docker-compose.yml así:
+yaml
+
+```bash
+version: '3'
+services:
+  app:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+```
+
+Inicia los contenedores
+Ejecuta:
+```bash
+docker-compose up -d
+```
+
+Verifica la ejecución
+Abre un navegador y accede a http://localhost:5000.
+
+Si todo está configurado correctamente, deberías ver la interfaz de BookStore.
+Detén los contenedores
+Cuando termines, detén los contenedores:
+```bash
+docker-compose down
+```
