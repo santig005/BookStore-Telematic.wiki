@@ -1,9 +1,3 @@
-## Documentación del Proyecto BookStore - Separada por Objetivos
-
----
-
-## Objetivo 1: Desplegar Monolito en VM AWS con Dominio, SSL y Nginx
-
 ### Configuración AWS Básica:
 
 * **EC2 Instance:**
