@@ -38,6 +38,12 @@ A continuación, presentaremos el diagrama técnico de despliegue:
   * Instalamos y configuramos inicialmente Nginx
   * Habilitamos y probamos el servicio
 
+La estructura interna de la aplicación monolítica, mostrando sus principales componentes ejecutables y de datos, se detalla en el siguiente Diagrama de Contenedores:
+
+![image](https://github.com/user-attachments/assets/808adefc-40fb-4882-a1c4-eb6154d20209)
+
+Como se observa, Nginx actúa como proxy para la aplicación web Flask, la cual a su vez interactúa con la base de datos MySQL. Ambos, la aplicación y la base de datos, corren como contenedores Docker.
+
 ---
 
 ### Despliegue del Monolito en EC2:
