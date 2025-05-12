@@ -2,13 +2,13 @@
 
 * **EC2 Instance:**
 
-  * Creamos una instancia EC2.
+  * Creamos una instancia EC2
   * Configuramos el Security Group permitiendo:
 
-    * SSH (puerto 22, desde nuestra IP).
-    * HTTP (puerto 80, desde cualquier IP).
-    * HTTPS (puerto 443, desde cualquier IP).
-  * Asignamos una Elastic IP fija para vincularla al dominio.
+    * SSH (puerto 22, desde nuestra IP)
+    * HTTP (puerto 80, desde cualquier IP)
+    * HTTPS (puerto 443, desde cualquier IP)
+  * Asignamos una Elastic IP fija para vincularla al dominio
 
 * **Configuración del Dominio:**
 
@@ -21,18 +21,18 @@
 
 * **Docker:**
 
-  * Instalamos Docker en la instancia EC2 (Amazon Linux 2 o Ubuntu).
-  * Configuramos el servicio Docker para que inicie automáticamente.
+  * Instalamos Docker en la instancia EC2
+  * Configuramos el servicio Docker para que inicie automáticamente
 
 * **Docker Compose:**
 
-  * Instalamos Docker Compose versión estable.
-  * Validamos la instalación con el comando `docker-compose --version`.
+  * Instalamos Docker Compose versión estable
+  * Validamos la instalación con el comando `docker-compose --version`
 
 * **Nginx:**
 
-  * Instalamos y configuramos inicialmente Nginx.
-  * Habilitamos y probamos el servicio.
+  * Instalamos y configuramos inicialmente Nginx
+  * Habilitamos y probamos el servicio
 
 ---
 
@@ -54,7 +54,7 @@
 * Validamos que la aplicación esté funcionando localmente (dentro de EC2):
 
   ```bash
-  curl http://localhost:5000
+  curl https://www.grwmdtmfsvjyy.store/
   ```
 
 ---
@@ -89,12 +89,7 @@
 
 ### Configuración SSL con Let’s Encrypt (Certbot):
 
-* Instalamos Certbot (según el sistema operativo de nuestra EC2):
-
-  ```bash
-  # Amazon Linux 2
-  sudo yum install -y certbot python2-certbot-nginx
-  ```
+* Instalamos Certbot:
 
   ```bash
   # Ubuntu
@@ -107,7 +102,7 @@
   sudo certbot --nginx -d proyecto2.midominio.tld
   ```
 
-* Validamos el acceso seguro a través del navegador (`https://proyecto2.midominio.tld`).
+* Validamos el acceso seguro a través del navegador (https://www.grwmdtmfsvjyy.store/)
 
 * Configuramos la renovación automática del certificado:
 
@@ -119,8 +114,8 @@
 
 ### Pruebas y Validaciones Finales del Objetivo 1:
 
-* Verificamos completamente la aplicación accediendo al dominio configurado con HTTPS.
-* Probamos las funcionalidades básicas de la aplicación desplegada (registro, login, ver catálogo, comprar, etc.).
+* Verificamos completamente la aplicación accediendo al dominio configurado con HTTPS
+* Probamos las funcionalidades básicas de la aplicación desplegada (registro, login, ver catálogo, comprar, etc.)
 
 ---
 
