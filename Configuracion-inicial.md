@@ -12,7 +12,7 @@ Asegúrate de tener instaladas las siguientes herramientas:
 - **Git**: Para clonar el repositorio.
 - **AWS CLI** (opcional): Si usas Amazon RDS o EKS, configura las credenciales de AWS.
 
-### 1)Clonar el Repositorio
+### 1) Clonar el Repositorio
 1. Obtén el código fuente desde Interactiva Virtual o un repositorio GitHub:
    ```bash
    git clone <URL-del-repositorio>
