@@ -2,6 +2,8 @@ Este objetivo representó un cambio significativo en la forma en que estructuram
 
 ![image](https://github.com/user-attachments/assets/0b64320f-128b-418e-aa2e-70ff3c60547d)
 
+![image](https://github.com/user-attachments/assets/d5a0ce53-1a81-4a75-bbbb-9cc34dbd2df3)
+
 ### Diseño y Refactorización:
 
 * Identificamos tres áreas funcionales claras dentro de la aplicación: autenticación, catálogo de libros, y gestión de compras y entregas.
