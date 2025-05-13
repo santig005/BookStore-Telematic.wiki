@@ -1,5 +1,7 @@
 Este objetivo representó un cambio significativo en la forma en que estructuramos nuestra aplicación. Pasamos de un enfoque monolítico a una arquitectura basada en microservicios, cada uno especializado en una función del negocio. Esto nos permitió ganar flexibilidad, independencia en despliegues, y un mayor control sobre la escalabilidad de cada componente.
 
+![image](https://github.com/user-attachments/assets/0b64320f-128b-418e-aa2e-70ff3c60547d)
+
 ### Diseño y Refactorización:
 
 * Identificamos tres áreas funcionales claras dentro de la aplicación: autenticación, catálogo de libros, y gestión de compras y entregas.
