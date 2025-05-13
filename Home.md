@@ -1,6 +1,16 @@
-### Introduccion
 
-BookStore es una aplicación web monolítica que simula un sistema de comercio electrónico para la venta distribuida de libros de segunda mano, a diferencia de tiendas como Amazon o Buscalibre, donde el stock es manejado por la empresa. Este proyecto, desarrollado como parte del curso de Tópicos Especiales en Telemática de la Universidad EAFIT, permite a los usuarios publicar sus propios libros para la venta, gestionar un catálogo, realizar compras, simular pagos y envíos. La aplicación está construida con **Flask**, utiliza una base de datos **MySQL** y se ejecuta con dos contenedores Docker (uno para la aplicación y otro para la base de datos), articulados mediante **Docker Compose**.
+**Introducción**
+
+Para el curso "ST0263 – Tópicos Especiales en Telemática", se nos proporcionó como punto de partida una aplicación monolítica funcional que simula un sistema de e-commerce para la venta de libros de segunda mano, denominado "BookStore". Esta aplicación inicial, aunque funcional en un entorno local con Docker, presentaba las limitaciones inherentes a una arquitectura monolítica en términos de escalabilidad, despliegue y tolerancia a fallos.
+
+El presente proyecto aborda la evolución de esta aplicación base a través de tres objetivos principales, diseñados para explorar y aplicar conceptos clave de arquitecturas en la nube utilizando Amazon Web Services (AWS):
+
+1.  **Desplegar el monolito inicial** en una infraestructura básica de nube (una única máquina virtual EC2) con acceso seguro vía HTTPS y un dominio propio, estableciendo así una línea base operativa.
+2.  **Implementar la escalabilidad horizontal y alta disponibilidad** para la aplicación monolítica, utilizando servicios administrados de AWS como Application Load Balancer (ALB), Auto Scaling Groups (ASG), bases de datos relacionales (RDS) y sistemas de archivos compartidos (EFS).
+3.  **Realizar una reingeniería de la arquitectura monolítica hacia un enfoque de microservicios.** Para este tercer y más avanzado objetivo, se requería separar la lógica de negocio original en tres servicios independientes (Autenticación, Catálogo, y Compra/Pago/Entrega), containerizarlos individualmente y desplegarlos en un clúster de Kubernetes (Amazon EKS) para una gestión y escalabilidad más granular y moderna.
+
+Este recorrido práctico permitió contrastar diferentes estrategias de despliegue y escalado, desde la simplicidad inicial del monolito hasta la complejidad y flexibilidad de los microservicios orquestados en la nube.
+
 
 ## Equipo:
 
