@@ -2,7 +2,7 @@ El primer objetivo del proyecto consistió en tomar la aplicación BookStore mon
 
 Para visualizar el sistema y su interacción principal en esta etapa, se presenta a continuación el Diagrama de Contexto del Sistema:
 
-![image](https://github.com/user-attachments/assets/bb534955-7bb8-475a-a0a2-74daf29ddc54)
+![image](https://github.com/user-attachments/assets/c381f4dd-4d9f-42ea-aa9f-d397921e6f2d)
 
 Como se ve en el diagrama, el sistema `BookStore Monolithic Application` es utilizado directamente por el `Usuario de BookStore` a través de HTTPS para realizar todas las operaciones de la plataforma.
 
