@@ -86,7 +86,7 @@ Como se observa, Nginx actúa como proxy para la aplicación web Flask, la cual 
   ```nginx
   server {
       listen 80;
-      server_name https://www.grwmdtmfsvjyy.store/
+      server_name www.grwmdtmfsvjyy.store grwmdtmfsvjyy.store
 
       location / {
           proxy_pass http://127.0.0.1:5000;
@@ -119,7 +119,7 @@ Como se observa, Nginx actúa como proxy para la aplicación web Flask, la cual 
 * Generamos el certificado SSL y actualizamos automáticamente Nginx:
 
   ```bash
-  sudo certbot --nginx -d proyecto2.midominio.tld
+  sudo certbot --nginx -d grwmdtmfsvjyy.store
   ```
 
 * Validamos el acceso seguro a través del navegador (https://www.grwmdtmfsvjyy.store/)
